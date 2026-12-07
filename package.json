@@ -87,7 +87,7 @@
     "jsdom": "^28.1.0",
     "prettier": "^3.8.1",
     "sass": "^1.97.3",
-    "terser": "^5.46.0",
+    "terser": "^5.51.3",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^7.3.7",
